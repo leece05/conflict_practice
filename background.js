@@ -19,7 +19,7 @@ function drawBackground() {
     setupBackground();
   }
 
-  background(12, 20, 43);
+  background(200);
 
   push();
   noStroke();
